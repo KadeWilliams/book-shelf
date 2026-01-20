@@ -1,0 +1,22 @@
+{
+  "books": [
+    {
+      "isbn13": "9780141439518",
+      "title": "Pride and Prejudice",
+      "subtitle": null,
+      "authors": ["Jane Austen"],
+      "publisher": "Penguin Classics",
+      "publishedYear": 2003,
+      "genres": ["Classic", "Romance"],
+      "language": "en",
+      "pageCount": 480,
+      "format": "Paperback",
+      "readStatus": "Read",
+      "rating": 5,
+      "personalNotes": "Read during summer break.",
+      "location": "Living Room Shelf A",
+      "coverUrl": "http://books.google.com"
+    }
+  ]
+}
+
